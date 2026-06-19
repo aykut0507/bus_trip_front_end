@@ -1,10 +1,14 @@
 class BustStationModel {
   final int id;
   final String name;
+  final double longtitude;
+  final double latitude;
 
   BustStationModel({
     required this.id,
     required this.name,
+    required this.longtitude,
+    required this.latitude,
   });
 
   // Objeyi JSON'a çevir
@@ -12,6 +16,8 @@ class BustStationModel {
     return {
       'id': id,
       'name': name,
+      'longtitude': longtitude,
+      'latitude': latitude
     };
   }
 
@@ -20,6 +26,8 @@ class BustStationModel {
     return BustStationModel(
       id: json['id'],
       name: json['name'],
+      longtitude: json['longtitude'],
+      latitude: json['latitude'],
     );
   }
 }
